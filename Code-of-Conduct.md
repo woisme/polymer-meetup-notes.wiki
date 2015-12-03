@@ -1,10 +1,13 @@
 #COMMUNITY GUIDELINES#
 
-###Be excellent to each other.### Treat everyone with respect. Participate while acknowledging that everyone deserves to be here — and each of us has the right to enjoy our experience without fear of harassment, discrimination, or condescension, whether blatant or via micro-aggressions.
+###Be excellent to each other.
+Treat everyone with respect. Participate while acknowledging that everyone deserves to be here — and each of us has the right to enjoy our experience without fear of harassment, discrimination, or condescension, whether blatant or not.
 
-###Speak up if you see or hear something.### Harassment is not tolerated, and you are empowered to politely engage when you or others are disrespected. Also, assume positive intent. The person making you feel uncomfortable may not be aware of what they are doing, and politely bringing their behavior to their attention is encouraged.
+###Speak up if you see or hear something.
+Harassment is not tolerated, and you are empowered to politely engage when you or others are disrespected. Also, assume positive intent. The person making you feel uncomfortable may not be aware of what they are doing, and politely bringing their behaviour to their attention is encouraged.
 
-###Practice saying "Yes and" to each other.### Build on each other’s ideas. We all benefit when we create together.
+###Practice saying "Yes and" to each other.
+Build on each other’s ideas. We all benefit when we create together.
 
 ###We have a ZERO TOLERANCE POLICY for harassment of any kind, including but not limited to:
 
@@ -16,11 +19,12 @@
 * Sexual images in public spaces
 * Inappropriate physical contact
 * Unwelcome sexual or physical attention
-###In relation to, but not limited to:###
 
-* Neurodiversity
+###In relation to, but not limited to:
+
+* neurodiversity
 * Race
-* Color
+* Colour
 * National origin
 * Gender
 * Gender identity
@@ -32,9 +36,10 @@
 * Appearance
 * Religion
 * Pregnancy
-We empower and encourage you to report any behavior that makes you or others feel uncomfortable by finding a Google staff member wearing a pink STAFF shirt or a Google speaker wearing a blue Polymer Summit shirt, or by emailing polymer-dev-summit@google.com.
+We empower and 
+encourage you to report any behaviour that makes you or others feel uncomfortable by finding a me or other presenters or organisers
 
-Any person behaving in a disorderly manner, engaging in harassing or uncomfortable behavior, or otherwise failing to comply with this policy may be removed from any Google-hosted event or refused admittance (including to future Google events) at any time in Google’s sole discretion. Individuals who are expelled from an event for a violation of this policy will not be provided with a refund.
+Any person behaving in a disorderly manner, engaging in harassing or uncomfortable behavior, or otherwise failing to comply with this policy may be removed from any future event or refused admittance (including to future events) at any time in our sole discretion. Individuals who are expelled from an event for a violation of this policy will not be provided with a refund.
 
 ###ANTI-HARASSMENT POLICY###
 
