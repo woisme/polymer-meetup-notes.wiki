@@ -1,4 +1,4 @@
-#COMMUNITY GUIDELINES#
+#Code of Conduct#
 
 ###Be excellent to each other.
 Treat everyone with respect. Participate while acknowledging that everyone deserves to be here — and each of us has the right to enjoy our experience without fear of harassment, discrimination, or condescension, whether blatant or not.
@@ -36,15 +36,15 @@ Build on each other’s ideas. We all benefit when we create together.
 * Appearance
 * Religion
 * Pregnancy
-We empower and 
-encourage you to report any behaviour that makes you or others feel uncomfortable by finding a me or other presenters or organisers
+
+We empower and encourage you to report any behaviour that makes you or others feel uncomfortable by finding a me or other presenters or organisers
 
 Any person behaving in a disorderly manner, engaging in harassing or uncomfortable behavior, or otherwise failing to comply with this policy may be removed from any future event or refused admittance (including to future events) at any time in our sole discretion. Individuals who are expelled from an event for a violation of this policy will not be provided with a refund.
 
 ###ANTI-HARASSMENT POLICY###
 
-Google is dedicated to providing a harassment-free and inclusive conference experience for everyone regardless of gender identity and expression, sexual orientation, differing abilities, neurodiversity, physical appearance, body size, ethnicity, nationality, age, religion, or other protected category. We do not tolerate harassment of conference participants in any form. Sexual language and imagery is not appropriate for any conference venue, including talks. Google takes these violations of our policy seriously and will respond appropriately. All attendees of the event must abide by our anti-harassment policy.
+We are dedicated to providing a harassment-free and inclusive conference experience for everyone regardless of gender identity and expression, sexual orientation, differing abilities, neurodiversity, physical appearance, body size, ethnicity, nationality, age, religion, or other protected category. We do not tolerate harassment of conference participants in any form. Sexual language and imagery is not appropriate for any conference venue, including talks. Google takes these violations of our policy seriously and will respond appropriately. All attendees of the event must abide by our anti-harassment policy.
 
 ###CONDUCT POLICY###
 
-Google reserves the right to refuse admittance to, or remove any person from the event (including future Google events) at any time in its sole discretion. This includes but is not limited to attendees behaving in a disorderly manner or failing to comply with the terms and conditions herein.
+We reserve the right to refuse admittance to, or remove any person from the event (including future events) at any time in its sole discretion. This includes but is not limited to attendees behaving in a disorderly manner or failing to comply with the terms and conditions herein.
